@@ -14,6 +14,8 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
 The anchors are equally spaced on a circle. On each redraw, color follows the starting anchor around the perimeter. A thread whose start and end are the same is skipped.
 
+Endpoint offset shifts every destination by the same number of anchors while preserving the multiplier.
+
 ## Verify
 
 Run the following command with Node.js 22 or newer.
